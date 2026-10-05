@@ -22,7 +22,7 @@ set $hibernate sudo -A systemctl suspend
 # #---Monitors ---# #
 # Setting up monitor placement
 set $monitor_left eDP-1
-set $monirot_right DP-1
+set $monitor_right DP-1
 
 # Setting keymap to German
 exec_always setxkbmap de
@@ -242,8 +242,6 @@ bindsym $mod+9		workspace $ws9
 bindsym $mod+0		workspace $ws10
 
 #assign workspace to monitor
-set $monitor_left "eDP-1"
-set $monitor_right "DP-1"
 workspace $ws1 output $monitor_right
 workspace $ws2 output $monitor_right
 workspace $ws3 output $monitor_right
