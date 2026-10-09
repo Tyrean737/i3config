@@ -14,6 +14,9 @@ let mapleader ="#"
 	set number
 	set relativenumber
 
+" Make sure .tex files are always detected as LaTeX
+	let g:tex_flavor = 'latex'
+
 " Splits open at the bottom and right, which is non-retarded, unlike vim defaults.
 	set splitbelow
 	set splitright
